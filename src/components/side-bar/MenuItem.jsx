@@ -4,7 +4,7 @@ import { useState } from 'react';
 export function MenuItem({ icon: Icon, label, active = false, subItems = [] }) {
   const [expanded, setExpanded] = useState(false);
   const hasSubItems = subItems && subItems.length > 0;
-  
+  console.log('MenuItem props:', { label, active, subItems });
   return (
     <div>
       <button
